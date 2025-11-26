@@ -1,0 +1,16 @@
+# Entornos virtuales
+.venv/
+env/
+*.egg-info/
+__pycache__/
+
+# Archivos de Python compilados
+*.pyc
+*.pyo
+*.pyd
+
+# Archivos de log
+*.log
+
+# Configuración local / secretos
+.env

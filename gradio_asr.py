@@ -11,10 +11,10 @@ def transcribir_audio(audio_file):
         return ""
 
     # Crear instancia de Whisper
-    w = Whisper(audio_file,model_name="medium")
+    w = Whisper(model_name="medium",device="cuda")
 
     # Transcribir
-    texto = w.transcribe()
+    texto = w.transcribe(audio_file)
 
     # Liberar VRAM
     w.unload()

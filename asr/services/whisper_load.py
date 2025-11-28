@@ -29,7 +29,7 @@ class WhisperLoad:
         Carga el modelo solo la primera vez que se accede a él.
         """
         if self._model is None:
-            self._model = whisper.load_model(self.model_name).to(self.device)
+            self._model = whisper.load_model(self.model_name,download_root="asr/models").to(self.device)
         return self._model
 
 
